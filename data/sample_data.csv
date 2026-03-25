@@ -1,0 +1,6 @@
+gene,variant,disease,evidence_summary,source_title,source_year,confidence_score
+EGFR,L858R,Non-small cell lung cancer,Associated with response to EGFR inhibitors,Example Lung Cancer Study,2022,0.92
+BRAF,V600E,Melanoma,Strong evidence for targeted therapy relevance,Example Melanoma Study,2021,0.95
+BRCA1,c.68_69del,Breast cancer,Pathogenic variant associated with hereditary cancer risk,Example BRCA Study,2020,0.97
+TP53,R175H,Multiple cancers,Common pathogenic alteration with broad oncologic relevance,Example TP53 Study,2019,0.88
+KRAS,G12D,Colorectal cancer,Frequently observed oncogenic driver with therapeutic implications,Example KRAS Study,2023,0.90
